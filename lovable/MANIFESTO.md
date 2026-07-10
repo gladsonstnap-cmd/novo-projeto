@@ -6,11 +6,13 @@ Este arquivo registra os projetos localizados no workspace Lovable `Gladson's Lo
 
 - Nome: Windows Guardian Suite
 - ID: `d849699a-c9f9-4a7f-9827-beef38c24ab8`
+- Commit Lovable: `e2480fcd15970c9b236e259c1f01d7a3427ad444`
 - Status: completo
 - Publicado: https://genius-win-fix.lovable.app
 - Editor: https://lovable.dev/projects/d849699a-c9f9-4a7f-9827-beef38c24ab8
 - Arquivos listados: 82
 - Observacao: possui `public/favicon.ico` binario.
+- Exportacao: link de acesso recebido em 2026-07-10; token `magic_link` nao foi salvo no GitHub por seguranca.
 
 ## focusforge-tool
 
